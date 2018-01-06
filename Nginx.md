@@ -10,7 +10,11 @@
 
 3. Configuração nginx
 
+Criar um arquivo de configuração
+
 `sudo nano /etc/nginx/sites-available/gtracker.conf`
+
+Obs: Configurar o path dos arquivos estáticos 
 
 4. Colocar um link simbólico em sites-enable para rodar o site 
 
