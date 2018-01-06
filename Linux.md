@@ -20,3 +20,21 @@ File explorer para linux na linha de comando:
 `sudo nmap <IP>`
 
 `ss -tnlp `
+
+# SSH
+
+1. Gerar chave
+
+`ssh-keygen -t rsa `
+
+2. Copiar a chave pública para o servidor (local temporário= pasta tmp): 
+
+`scp /home/usuário/.ssh/id_rsa.pub <usuariossh>@<ipdoservidor>:/tmp `
+
+3. Acessar o servidor via ssh
+
+`ssh <usuariossh>@<ipdoservidor> `
+
+4. Concatenar o conteúdo da chave para o arquivos de clientes autorizados no servidor. 
+
+`cat /tmp/id_rsa.pub >> ~/.ssh/authorized_keys2 `
