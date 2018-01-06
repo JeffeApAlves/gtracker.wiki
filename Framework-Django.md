@@ -10,4 +10,4 @@ pgAdmin4
 
 4. Executando a aplicação
  
-`<PATH_OF_APP>/manage.py runserver <IP_SERVER>`
+`python <PATH_OF_APP>/manage.py runserver <IP_SERVER>`
