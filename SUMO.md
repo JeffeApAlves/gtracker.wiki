@@ -4,6 +4,8 @@ Adicionar a variável de ambiente SUMO_HOME = <path do sumo>
 
 `nano $HOME/.baschrc`
 
+`SUMO_PATH=<path_do_bin_sumo>`
+
 # Tools
 osmBuild.py - executa o netconver e o polyconvert
 
