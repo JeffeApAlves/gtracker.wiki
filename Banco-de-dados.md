@@ -6,21 +6,24 @@
 
 Executando  a ferramenta de gerenciamento
 
- python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
+    python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
 
-# 4. Banco de dados (postgres)
+# Banco de dados (postgres)
 
-    4.1 Verificar banco
+## Verificando o banco
+
         psql -h HOST -U USUARIODOBANCO -W
         SELECT version();
 
-    4.1 Configuracao do ip  e porta do servifor 
-        sudo nano /etc/postgresql/9.6/main/postgresql.conf
+## Configuração do IP  e porta do servidor 
+        
+    sudo nano /etc/postgresql/9.6/main/postgresql.conf
 
-    4.2. Configuracao forma de acesso dos usuarios
+## Configuração forma de acesso dos usuários
+
         sudo nano /etc/postgresql/9.6/main/pg_hba.conf
 
-    4.3 Criacao de usuario banco de dados
+## Criação de usuário banco de dados
 
         psql -h 192.168.42.1 -U postgres -W
 
@@ -28,5 +31,7 @@ Executando  a ferramenta de gerenciamento
         ALTER USER my_user_name with password 'my_secure_password';
         ALTER USER nomedousuario PASSWORD 'senha';
 
-    4.4 nano /var/log/postgresql/postgresql-9.6-main.log
+## LOG
+
+    nano /var/log/postgresql/postgresql-9.6-main.log
 
