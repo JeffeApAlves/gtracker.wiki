@@ -46,8 +46,7 @@ Para visualizar o nome do serviço instalar da
 
 `pip install setproctitle`
 
-
-15.1 utilitário visualizar servicos  
+## Utilitário visualizar serviços  
 
 Verifica o status de um serviço
 
