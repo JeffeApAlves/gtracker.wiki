@@ -10,4 +10,4 @@ pgAdmin4
 
 4. Executando a aplicação
  
-`<WORK_SPACE>/WebAPP/GoodsTracker/manage.py runserver <IP_SERVER>`
+`<PATH_OF_APP>/manage.py runserver <IP_SERVER>`
