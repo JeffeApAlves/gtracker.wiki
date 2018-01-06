@@ -38,7 +38,7 @@ cmd: Possíveis => status | stop | start | restart`
 
 # Gerenciador de serviços
 
-[Inicilizando serviços](http://www.bosontreinamentos.com.br/linux/16-inicializacao-init-runlevels-init-d-inittab-e-telinit-linux/)
+[Inicializando serviços](http://www.bosontreinamentos.com.br/linux/16-inicializacao-init-runlevels-init-d-inittab-e-telinit-linux/)
 
 Para visualizar o nome do serviço instalar da
 
