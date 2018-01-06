@@ -6,7 +6,7 @@
 
 Editar arquivo 
 
-`nano /etc/supervisor/supervisord.conf,`
+`nano /etc/supervisor/supervisord.conf`
 
 Excluir comentário da linha 
 
