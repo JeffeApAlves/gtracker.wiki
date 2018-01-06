@@ -1,14 +1,22 @@
 # Instalacao:
 
+## Preparar repositório de arquivos estáticos
+
+1. Coletar do projeto os arquivos estáticos para que o nginx possa servi-lo
+
+`python manage.py collectstatic`
+
+2. Copiar os demais arquivos estáticos para o repositório
+
+`cp -r <path_do_site>/personal/static/* <path_do_rep_estatico>`  
+
+## Instalar nginx
+
 1. Instalar o pacote nginx
 
 `sudo aptitude install nginx`
 
-2. Coletar do projeto os arquivos estáticos para que o nginx possa servi-lo
-
-`python manage.py collectstatic`
-
-3. Configuração nginx
+2. Configuração nginx
 
 Criar um arquivo de configuração
 
