@@ -6,8 +6,8 @@ VS Code for linux, nano
 
 MCUXPresso,Eclipse
 
-## Sniffer
+## Monitors network
 
-wireshark
+sniffer - wireshark
 
-## Ntopng
+trafic - Ntopng
