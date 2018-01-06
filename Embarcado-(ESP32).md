@@ -4,18 +4,21 @@ O toolchain possui um gdb client que pode ser usado com o OpenOCD para debug.
 
 ## Toolchains
 
-### Instalação e configuração
+[Manual de instalação](https://github.com/espressif/esp-idf/blob/master/docs/get-started/linux-setup.rst)
 
+[Configuração toolchain](https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html)    
 
-2. Adicionar no .bashrc o path do toolchain na variável PATH 
+Configuração
 
-`export PATH=$PATH:$HOME/esp/xtensa-esp32-elf/bin`
+Adicionar no .bashrc o path do toolchain na variável PATH 
 
-## SDK 
+`export PATH=$PATH:<path do toolchain>/bin`
 
-1. Instalação do SDK esp-idf
+## SDK (esp-idf) 
 
-Clonar o repositório oficial e os submodulos [(link repositório oficial)](https://github.com/espressif/esp-idf)
+1. Clonar o repositório oficial e os submodulos 
+
+`git clone --recursive https://github.com/espressif/esp-idf `
 
 2. Adicionar no .bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
 
@@ -23,4 +26,3 @@ Clonar o repositório oficial e os submodulos [(link repositório oficial)](http
 
 [Manual de instalação e configuração](http://esp-idf.readthedocs.io/en/latest/get-started/)
         
-[Configuração toolchain](https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html)    
