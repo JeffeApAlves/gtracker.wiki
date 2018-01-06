@@ -1,3 +1,5 @@
-# 1. Instalação do RabbitMQ
+# Instalação do RabbitMQ
 
-1.1 Erlang
+1. Instalação Erlang
+
+2. Instalação RabbitMQ
