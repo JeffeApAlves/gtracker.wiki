@@ -13,7 +13,7 @@ Como transceptor Wifi\BT\BLE está sendo utilizando o ESP32 com FreeRTOS também
 Apesar do ESP32 ser mais que um transceiver o custo permite utiliza-lo paenas para essa finalidade
 
 ## SW Web
-Backend: Django  e Redis com utilização de Channel (websocket) para atualizações, em tempo real no Frontend (Bootstrap+JS+CSS+Chart.js).
+Backend: Django com utilização de Channel (abstração de websocket+Redis) para atualizações, em tempo real do frontend (Bootstrap+JS+CSS+Chart.js).
 Message Broker: RabbitMQ com o protocolo AMQP e MQTT
 Google maps API
 
