@@ -1,11 +1,12 @@
-# 3. Instalacao ferramenta de adm do banco de dados(Postgres)
+# Instalação ferramenta de adm do banco de dados(Postgres)
 
-    3.1 Configuração
+# Configuração
 
     sudo nano ~/.virtualenvs/gTracker/lib/python3.5/site-packages/pgadmin4/config.py
 
-    3.2 Rodando a ferramenta de gerenciamento 
-    python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
+Executando  a ferramenta de gerenciamento
+
+ python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
 
 # 4. Banco de dados (postgres)
 
