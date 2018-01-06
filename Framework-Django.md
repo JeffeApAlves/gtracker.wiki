@@ -2,9 +2,11 @@
 
 2. Instalação dos pacotes
 
+`workon <enviroment_name>`
+
 `pip install -r requerements.txt`
 
-3. Instalando o adm do postgree (instalado separado, pois não esta no repositório)
+3. Instalação do adm do postgree (instalado separado, pois não está no repositório)
 
 pgAdmin4
 
