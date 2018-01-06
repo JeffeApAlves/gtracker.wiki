@@ -12,7 +12,9 @@ Executando
 
 Finalizando 
 
-`kill -HUP sudo kill -HUP `cat /tmp/web_django.pid``
+`kill -HUP sudo kill -HUP `cat <web_django.pid>``
+
+`uwsgi --stop <web_django.pid>`
 
 Referencias: 
 
