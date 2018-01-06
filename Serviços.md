@@ -46,12 +46,16 @@ Para visualizar o nome do serviço instalar da
 
 `pip install setproctitle`
 
-## Utilitário visualizar serviços  
+### Utilitário visualizar serviços  
 
 Verifica o status de um serviço
 
-`sudo service postgresql status/start/stop/restart`
+`sudo service <serviço> status/start/stop/restart`
 
-Lista servicos
+Exemplo:
+
+`sudo service postgresql status`
+
+### Lista serviços
 
 `ps axf`
