@@ -1,8 +1,10 @@
 # omnet++
 
-[Instalação](https://omnetpp.org/doc/omnetpp/InstallGuide.pdf)
+## Instalação 
 
-Executando a IDE
+[Manual](https://omnetpp.org/doc/omnetpp/InstallGuide.pdf)
+
+## Executando a IDE
 
 `omnetpp`
 
