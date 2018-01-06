@@ -1,10 +1,4 @@
 
-## Sniffer
-
-wireshark
-
-## Ntopng
-
 ## Mapeamento dos hosts
 
 1. Editar o arquivo
@@ -27,4 +21,4 @@ wireshark
 
 5432                                                   gtracker-data
 
-/phpldapadmin/                                          Adm LDAP
+/phpldapadmin/                                         Adm LDAP
