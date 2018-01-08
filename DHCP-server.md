@@ -1,5 +1,5 @@
 # isc-dhcp-server
 
-Configuração
+## Configuração
     
 `sudo nano /etc/dhcpcd.conf`
