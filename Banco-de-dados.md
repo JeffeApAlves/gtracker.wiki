@@ -1,37 +1,43 @@
-# Instalação ferramenta de adm do banco de dados(Postgres)
+# PostGreSQL (Banco de dados)
 
-# Configuração
+## Instalação
 
-    sudo nano ~/.virtualenvs/gTracker/lib/python3.5/site-packages/pgadmin4/config.py
+# pgAdm
 
-Executando  a ferramenta de gerenciamento
+ferramenta de adm do banco de dados(PostgreSQL)
 
-    python ../env/lib/python3.6/site-packages/pgadmin4/pgAdmin4.py
+## Instalação 
 
-# Banco de dados (postgres)
+## Executando a ferramenta
 
-## Verificando o banco
+       python <python_path>/site-packages/pgadmin4/pgAdmin4.py
 
-        psql -h HOST -U USUARIODOBANCO -W
-        SELECT version();
+## Configuração
 
-## Configuração do IP  e porta do servidor 
+       sudo nano ~<python_path>/site-packages/pgadmin4/config.py
+
+1. Verificando o banco
+
+       psql -h HOST -U USUARIODOBANCO -W
+       SELECT version();
+
+2. Configuração do IP  e porta do servidor 
         
-    sudo nano /etc/postgresql/9.6/main/postgresql.conf
+       sudo nano /etc/postgresql/9.6/main/postgresql.conf
 
-## Configuração forma de acesso dos usuários
+3. Configuração forma de acesso dos usuários
 
-        sudo nano /etc/postgresql/9.6/main/pg_hba.conf
+       sudo nano /etc/postgresql/9.6/main/pg_hba.conf
 
-## Criação de usuário banco de dados
+4. Criação de usuário banco de dados
 
-        psql -h 192.168.42.1 -U postgres -W
+       psql -h 192.168.42.1 -U postgres -W
 
-        CREATE USER nomedousuario SUPERUSER INHERIT CREATEDB CREATEROLE;
-        ALTER USER my_user_name with password 'my_secure_password';
-        ALTER USER nomedousuario PASSWORD 'senha';
+       CREATE USER nomedousuario SUPERUSER INHERIT CREATEDB CREATEROLE;
+       ALTER USER my_user_name with password 'my_secure_password';
+       ALTER USER nomedousuario PASSWORD 'senha';
 
-## LOG
+5. LOG
 
-    nano /var/log/postgresql/postgresql-9.6-main.log
+       nano /var/log/postgresql/postgresql-9.6-main.log
 
