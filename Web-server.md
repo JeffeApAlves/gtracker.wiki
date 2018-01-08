@@ -1,6 +1,6 @@
-# Instalacao:
+# Nginx:
 
-## Preparar repositório de arquivos estáticos
+## Preparação do repositório de arquivos estáticos
 
 1. Coletar do projeto os arquivos estáticos para que o nginx possa servi-lo
 
