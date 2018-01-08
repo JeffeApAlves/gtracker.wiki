@@ -1,7 +1,7 @@
-Instalando  DNS
+## Instalação
 
 `sudo apt install namebench`
 
-Execução: 
+## Execução 
 
 `namebench`
