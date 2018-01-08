@@ -16,6 +16,8 @@ Adicionar no .bashrc o path do toolchain na variável PATH
 
 ## SDK (esp-idf) 
 
+### Instalação 
+
 1. Clonar o repositório oficial e os submodulos 
 
 `git clone --recursive https://github.com/espressif/esp-idf `
@@ -23,6 +25,12 @@ Adicionar no .bashrc o path do toolchain na variável PATH
 2. Adicionar no .bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
 
 `export IDF_PATH=~/esp/esp-idf`
+
+### Atualização
+
+`git pull`
+
+`git pull --recurse-submodules`
 
 [Manual de instalação e configuração](http://esp-idf.readthedocs.io/en/latest/get-started/)
         
