@@ -1,5 +1,7 @@
 # 1. Ambiente virtual Python (virtualenvwrapper)
 
+## Instalação
+
 1.1 Instalar a ferramenta de gerenciamento de ambientes Python
 
 `sudo pip install virtualenvwrapper`
@@ -30,17 +32,21 @@
 
 `cpvirtualenv <nameOfEnvironment>`
 
+## Execução 
+
 1.7 Ativa o ambiente
 
 `workon nome_ambiente`
 
-1.8.Python 2.7 (Qunado necessaŕio)
-Selecionar atraves do 
+
+## Info adicionais
+
+Selecionar outra versão do Python
 
 `sudo update-alternatives --config python`
 
-Referencias: 
+## Referencias: 
 
-[Uso virtualenv](https://pt.stackoverflow.com/questions/52/como-usar-o-virtualenv-para-gerenciar-as-depend%C3%AAncias-duma-aplica%C3%A7%C3%A3o-python)
+[link1](https://pt.stackoverflow.com/questions/52/como-usar-o-virtualenv-para-gerenciar-as-depend%C3%AAncias-duma-aplica%C3%A7%C3%A3o-python)
 
-[Uso virtualenv](https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3)
+[link2](https://stackoverflow.com/questions/16123459/virtualenvwrapper-and-python-3)
