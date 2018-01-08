@@ -1,6 +1,8 @@
-## Identificação/autorização (LDAP)
+# LDAP
 
 Autenticação e politica de acesso
+
+## Identificação/autorização
 
 `sudo nano /etc/phpldapadmin/config.php`
 
