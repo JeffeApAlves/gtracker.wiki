@@ -1,22 +1,29 @@
-# Instalação
+## Instalação
 
-Adicionar a variável de ambiente SUMO_HOME = <path do sumo>
+1. Instalar os pacotes
+
+`sudo apt-get install sumo sumo-tools sumo-doc`
+
+2. Adicionar a variável de ambiente SUMO_HOME = <path do sumo>
 
 `nano $HOME/.baschrc`
 
 `SUMO_PATH=<path_do_bin_sumo>`
 
-# Tools
-osmBuild.py - executa o netconver e o polyconvert
+[Manual de instalação](http://sumo.dlr.de/wiki/Installing)
 
-osmGet - download do map
+## Descrição das ferramentas
 
-sumo-gui execução a simulação com o modo gráfico habilitado
+osmBuild.py: executa o netconver e o polyconvert
 
-sumo simulação sem o modo gráfico
+osmGet: download do map
 
-netconvert converte mapas(osm,...) para o formato sumo
+sumo-gui: execução a simulação com o modo gráfico habilitado
 
-polyconvert converte os poligonos do mapa para o formato sumo
+sumo: simulação sem o modo gráfico
 
-netedt -  editor de net.xml (formato sumo)
+netconvert: converte mapas(osm,...) para o formato sumo
+
+polyconvert: converte os poligonos do mapa para o formato sumo
+
+netedt: editor de net.xml (formato sumo)
