@@ -1,4 +1,4 @@
-# hostapd
+## hostapd
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
