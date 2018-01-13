@@ -21,4 +21,6 @@ arquivo de configuração da interface se enontra na rasp em
            
 `bcm2835gpio_trst_num 7`
 
+bcm2835gpio_swd_nums 25 24
+
 `adapter_khz 20000`
