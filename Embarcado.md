@@ -8,12 +8,32 @@ O toolchain possui um gdb client que pode ser usado com o OpenOCD para debug.
 
 [Configuração toolchain](https://esp-idf.readthedocs.io/en/v2.0/linux-setup.html)    
 
-Configuração
+### Configuração
 
 Adicionar no .bashrc o path do toolchain na variável PATH 
 
 `export PATH=$PATH:<path do toolchain>/bin`
 
+## SDK (esp-idf) 
+
+### Instalação 
+
+1. Clonar o repositório oficial e os submodulos 
+
+`git clone --recursive https://github.com/espressif/esp-idf `
+
+2. Adicionar no .bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
+
+`export IDF_PATH=~/esp/esp-idf`
+
+### Atualização
+
+`git pull`
+
+`git pull --recurse-submodules`
+
+[Manual de instalação e configuração](http://esp-idf.readthedocs.io/en/latest/get-started/)
+   
 ## Debug
 
 ### Instalando as dependencias
@@ -39,31 +59,7 @@ Para compila o OpenOCD use a sequencia de comandos abaixo:
 
 As opções --enable-sysfsgpio --enable-bcm2835gpio são para uso do GPIO da Raspberry como jtag
 
-## SDK (esp-idf) 
-
-### Instalação 
-
-1. Clonar o repositório oficial e os submodulos 
-
-`git clone --recursive https://github.com/espressif/esp-idf `
-
-2. Adicionar no .bashrc a variável de ambiente IDF_PATH apontando para o bin do repositório clonado 
-
-`export IDF_PATH=~/esp/esp-idf`
-
-### Atualização
-
-`git pull`
-
-`git pull --recurse-submodules`
-
-[Manual de instalação e configuração](http://esp-idf.readthedocs.io/en/latest/get-started/)
-        
-# M0+
-
-# RTOS (FreeRTOS)
-
-Raspberry como adaptador JTAG
+# Raspberry (as JTAG adapter)
 
 # Descrição
 ******************************************************************
@@ -91,9 +87,6 @@ Atraveś do GPIO aRb irá se conectar na porta JTAG do dispositivo target que se
 `bcm2835gpio_srst_num 18`
 
 `adapter_khz 20000`
-
-
-# Raspberry PI
 
 ## wiringpi
 
