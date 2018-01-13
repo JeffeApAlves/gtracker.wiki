@@ -19,8 +19,10 @@ arquivo de configuração da interface se enontra na rasp em
 
 2. Adicionar ou editar as propriedades
            
-`bcm2835gpio_trst_num 7`
+`bcm2835gpio_swd_nums 25 24`
 
-bcm2835gpio_swd_nums 25 24
+`bcm2835gpio_trst_num 7 `
+
+`bcm2835gpio_srst_num 18`
 
 `adapter_khz 20000`
