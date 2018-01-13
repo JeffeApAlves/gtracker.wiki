@@ -14,6 +14,22 @@ Adicionar no .bashrc o path do toolchain na variável PATH
 
 `export PATH=$PATH:<path do toolchain>/bin`
 
+## Openocd (server)
+
+O ESP32 utiliza uma versão alterada do openocd. Essa versão pode ser adquirida através do comando abaixo:
+
+`git clone --recursive https://github.com/espressif/openocd-esp32.git `
+
+### Compilando OpenOCD
+-----------------
+
+To build OpenOCD, use the following sequence of commands:
+
+     ./bootstrap (when building from the git repository)
+     ./configure [options]
+     make
+     sudo make install
+
 ## SDK (esp-idf) 
 
 ### Instalação 
