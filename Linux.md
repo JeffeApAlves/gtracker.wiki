@@ -29,7 +29,11 @@ File explorer para linux na linha de comando:
 
 2. Copiar a chave pública para o servidor (local temporário= pasta tmp): 
 
-`scp /home/usuário/.ssh/id_rsa.pub <usuariossh>@<ipdoservidor>:/tmp `
+`ssh-copy-id <usuariossh>r@<ip-machine>`
+
+ou
+
+`scp /home/usuário/.ssh/id_rsa.pub <usuariossh>@<ip-machine>:/tmp `
 
 3. Acessar o servidor via ssh
 
