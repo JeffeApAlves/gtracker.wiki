@@ -61,4 +61,4 @@ As opções --enable-sysfsgpio --enable-bcm2835gpio são para uso do GPIO da Ras
 
 Instalação da ferramenta de manipulação de GPIO
 
-sudo apt-get install wiringpi
+`sudo apt-get install wiringpi`
