@@ -22,8 +22,7 @@ O ESP32 utiliza uma versão alterada do openocd. Essa versão pode ser adquirida
 
 ### Compilando OpenOCD
 -----------------
-
-To build OpenOCD, use the following sequence of commands:
+Para compila o OpenOCD use a sequencia de comandos abaixo:
 
      cd <diretorio onde foi clonado>
      sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0 
