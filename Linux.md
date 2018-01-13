@@ -21,6 +21,12 @@ File explorer para linux na linha de comando:
 
 `ss -tnlp `
 
+# Usuário
+
+Criando um usuário
+
+`adduser -m <nome_usuario>`
+
 # SSH
 
 1. Gerar chave
