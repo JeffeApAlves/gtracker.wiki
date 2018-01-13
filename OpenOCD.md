@@ -9,15 +9,15 @@ Server para clientes gdb.Rodando na raspberry pi 0, transformando-a em um adapte
           
 [Manual de configuração](http://esp-idf.readthedocs.io/en/latest/api-guides/jtag-debugging/tips-and-quirks.html#jtag-debugging-tip-openocd-configure-target)
 
-### Configurar a interface para RBPI0
+### Configuração a interface para RBPI0
 
 arquivo de configuração da interface se enontra na rasp em 
 
-Editando o arquivo 
+1. Abrir o arquivo de configuração da interface respectivo da rb para edição 
 
 `nano /usr/local/share/openocd/scripts/interface/raspberrypi-native.cfg`
 
-Adicionar ou alterar as propriedades:
+2 Adicionar ou editar as propriedades
            
 `bcm2835gpio_trst_num 7`
 
