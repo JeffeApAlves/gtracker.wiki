@@ -17,7 +17,7 @@ arquivo de configuração da interface se enontra na rasp em
 
 `nano /usr/local/share/openocd/scripts/interface/raspberrypi-native.cfg`
 
-2 Adicionar ou editar as propriedades
+2. Adicionar ou editar as propriedades
            
 `bcm2835gpio_trst_num 7`
 
