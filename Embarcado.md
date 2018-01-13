@@ -65,9 +65,7 @@ Atraveś do GPIO aRb irá se conectar na porta JTAG do dispositivo target que se
     
 É possível configurar a interface de uso. no caso foi configurado de forma a utilizar o GPIOS da própria rb.
 
-### Configuração do openocd: 
-
-### Configuração da interface
+### Configuração da interface do OpenOCD
 
 1. Abrir o arquivo de configuração da interface para edição 
 
