@@ -14,7 +14,13 @@ Adicionar no .bashrc o path do toolchain na variável PATH
 
 `export PATH=$PATH:<path do toolchain>/bin`
 
-## Openocd (server)
+## Debug
+
+### Instalando as dependencias
+
+`sudo apt-get install build-essential git-core cmake doxygen libusb-1.0 make libtool pkg-config autoconf automake texinfo`
+
+### Openocd (server)
 
 O ESP32 utiliza uma versão alterada do openocd. Essa versão pode ser adquirida através do comando abaixo:
 
