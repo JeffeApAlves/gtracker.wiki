@@ -56,3 +56,9 @@ As opções --enable-sysfsgpio --enable-bcm2835gpio são para uso do GPIO da Ras
 # M0+
 
 # RTOS (FreeRTOS)
+
+# Raspberry PI
+
+Instalação da ferramenta de manipulação de GPIO
+
+sudo apt-get install wiringpi
