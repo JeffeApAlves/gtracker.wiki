@@ -59,6 +59,8 @@ As opções --enable-sysfsgpio --enable-bcm2835gpio são para uso do GPIO da Ras
 
 # Raspberry PI
 
-Instalação da ferramenta de manipulação de GPIO
+## wiringpi
+
+Instalação da biblioteca de manipulação de GPIO. (utilizada na função de reset do ESP32)
 
 `sudo apt-get install wiringpi`
