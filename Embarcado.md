@@ -61,10 +61,8 @@ As opções --enable-sysfsgpio --enable-bcm2835gpio são para uso do GPIO da Ras
 
 ### Raspberry (as JTAG adapter)
 
-Atraveś do GPIO aRb irá se conectar na porta JTAG do dispositivo target que se pretende debugar e subirá o servidor gdb.
+Através do GPIO a Rb irá se conectar na porta JTAG do dispositivo target que se pretende debugar e subirá o servidor gdb.
     
-É possível configurar a interface de uso. no caso foi configurado de forma a utilizar o GPIOS da própria rb.
-
 ### Configuração da interface do OpenOCD
 
 1. Abrir o arquivo de configuração da interface para edição 
