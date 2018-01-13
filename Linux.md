@@ -23,9 +23,17 @@ File explorer para linux na linha de comando:
 
 # Usuário
 
-Criando um usuário
+## Criando um usuário
 
 `adduser -m <nome_usuario>`
+
+## Habilitando o sudo para o usuário
+
+1. Executar o visudo
+
+`visudo`
+
+`<usuario> ALL=NOPASSWD: ALL`
 
 # SSH
 
