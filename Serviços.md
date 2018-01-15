@@ -16,20 +16,29 @@ Excluir comentário da linha
 
 ## Arquivos *.conf
   
-    [program:daphne]
-    command=<path_do_script_de_inicialização>/daphne_start.sh
-    user=gtracker
-    stdout_logfile=/var/www/gtracker/logs/daphne.log
-    redirect_stderr=true
-    autostart=true
-    autorestart=true
-
-`sudo nano  /etc/supervisor/conf.d/<app-django>.conf`
+     [program:daphne]
+     command=<path/script_de_inicializacao_do_daphne.sh>
+     user=gtracker
+     stdout_logfile=<path/log_file>
+     redirect_stderr=true
+     autostart=true
+     autorestart=true
 
      [program:gtracker]
-     command=<path_do_script_de_inicialização>/app_start.sh
+     command=<path/script_de_inicialização_do_app.sh>
      user=gtracker
-     stdout_logfile=/var/www/gtracker/logs/gtracker.log
+     stdout_logfile=<path/log_file>
+     redirect_stderr=true
+     autostart=true
+     autorestart=true
+
+     [program:gtracker-runworker]
+     command=<path/script_de_inicialização_do_runworker.sh>
+     directory=/var/www/gtracker/web
+     numprocs=4
+     process_name=%(program_name)s_%(process_num)02d
+     user=gtracker
+     stdout_logfile=<path/log_file>
      redirect_stderr=true
      autostart=true
      autorestart=true
