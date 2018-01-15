@@ -28,7 +28,7 @@ Verifica os arquivos conf e start com as novas configurações
 
 Comando possíveis
 
-`sudo supervisorctl <cmd> <nome_do_processo> 
+`sudo supervisorctl <cmd> <nome_do_processo>`
 
 Onde
 
