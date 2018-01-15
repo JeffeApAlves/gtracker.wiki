@@ -11,6 +11,7 @@ Editar arquivo
 Excluir comentário da linha 
 
 1. Adicionar o caminho do diretorio que possui os conf's e scripts de inicialização
+
 `files = /etc/supervisor/conf.d/*.conf  <caminho do diretorio startup>/*.conf`
 
 ## Arquivos *.conf
