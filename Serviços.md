@@ -10,14 +10,11 @@ Editar arquivo
 
 Excluir comentário da linha 
 
-`files = /etc/supervisor/conf.d/*.conf`
+1. Adicionar o caminho do diretorio que possui os conf's e scripts de inicialização
+`files = /etc/supervisor/conf.d/*.conf  <caminho do diretorio startup>/*.conf`
 
-Obs: Um segundo include feito após essa linha provocou o não aparecimento dos apps disponíveis
-
-Criar o arquivo de  Configuração 
-
-`sudo nano  /etc/supervisor/conf.d/daphne.conf`
-
+## Arquivos *.conf
+  
     [program:daphne]
     command=<path_do_script_de_inicialização>/daphne_start.sh
     user=gtracker
