@@ -44,13 +44,11 @@ Verifica os arquivos conf e start com as novas configurações
 
 Comando possíveis
 
-`sudo supervisorctl <cmd> <nome_do_processo>`
+`sudo supervisorctl COMMAND <nome_do_processo>`
 
-Onde
+Commands:
 
-nome_do_process: nome do processo criado
-
-cmd: Possíveis => status | stop | start | restart`
+status | stop | start | restart
 
 # Gerenciador de serviços
 
@@ -66,7 +64,11 @@ Para visualizar o nome do serviço instalar da
 
 Verifica o status de um serviço
 
-`sudo service <serviço> status/start/stop/restart`
+`sudo service <serviço> COMMAND` 
+
+Command:
+
+status | start | stop | restart
 
 Exemplo:
 
