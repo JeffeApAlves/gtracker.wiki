@@ -8,6 +8,12 @@ File explorer para linux na linha de comando:
 
 # Rede 
 
+## Mapeamento dos hosts
+
+1. Editar o arquivo
+
+`nano /etc/hosts`
+
 ## Verificando quais portas estão escutando
 
 `netstat -atp tcp | grep -i "listen"`
