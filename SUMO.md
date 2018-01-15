@@ -4,7 +4,9 @@
 
 `sudo apt-get install sumo sumo-tools sumo-doc`
 
-2. Adicionar a variável de ambiente SUMO_HOME = <path do sumo>
+2. Adicionar a variável de ambiente SUMO_HOME
+
+`SUMO_HOME = <path do sumo>`
 
 `nano $HOME/.baschrc`
 
