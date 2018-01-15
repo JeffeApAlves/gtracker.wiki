@@ -16,9 +16,25 @@ Obs: Um segundo include feito após essa linha provocou o não aparecimento dos 
 
 Criar o arquivo de  Configuração 
 
-`sudo nano  /etc/supervisor/conf.d/<nome_app>.conf`
-
 `sudo nano  /etc/supervisor/conf.d/daphne.conf`
+
+    [program:daphne]
+    command=<path_do_script_de_inicialização>/daphne_start.sh
+    user=gtracker
+    stdout_logfile=/var/www/gtracker/logs/daphne.log
+    redirect_stderr=true
+    autostart=true
+    autorestart=true
+
+`sudo nano  /etc/supervisor/conf.d/<app-django>.conf`
+
+     [program:gtracker]
+     command=<path_do_script_de_inicialização>/app_start.sh
+     user=gtracker
+     stdout_logfile=/var/www/gtracker/logs/gtracker.log
+     redirect_stderr=true
+     autostart=true
+     autorestart=true
 
 Verifica os arquivos conf e start com as novas configurações
 
