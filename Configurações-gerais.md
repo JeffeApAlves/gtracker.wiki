@@ -1,11 +1,5 @@
 
-## Mapeamento dos hosts
-
-1. Editar o arquivo
-
-`nano /etc/hosts`
-
-## Ports
+# Ports
       
 15672                                                  web Adm RabbitMQ
 
