@@ -38,6 +38,7 @@ ALTER USER my_user_name with password 'my_secure_password';
 ALTER USER nomedousuario PASSWORD 'senha';
 ```
 5. LOG
+
 ```shell
 nano /var/log/postgresql/postgresql-9.6-main.log
 ```
