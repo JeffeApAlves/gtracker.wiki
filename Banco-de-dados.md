@@ -4,7 +4,7 @@
 
 # pgAdm
 
-ferramenta de adm do banco de dados(PostgreSQL)
+Ferramenta de adm do banco de dados(PostgreSQL)
 
 ## Instalação 
 
