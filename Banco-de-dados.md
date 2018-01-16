@@ -33,9 +33,9 @@ sudo nano /etc/postgresql/9.6/main/pg_hba.conf
 ```shell
 psql -h 192.168.42.1 -U postgres -W
 
-CREATE USER nomedousuario SUPERUSER INHERIT CREATEDB CREATEROLE;
-ALTER USER my_user_name with password 'my_secure_password';
-ALTER USER nomedousuario PASSWORD 'senha';
+CREATE USER <nomedousuario> SUPERUSER INHERIT CREATEDB CREATEROLE;
+ALTER USER nomedousuario> with password <my_secure_password>;
+ALTER USER <nomedousuario> PASSWORD <nova_senha>;
 ```
 5. LOG
 
