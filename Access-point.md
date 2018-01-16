@@ -1,4 +1,4 @@
-# hostapd
+# Software hostapd
 
 ## Instalação
 
@@ -6,7 +6,7 @@
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-Editar a propriedade _net.ipv4.ip_forward=1_ 
+Configurar para 1 a propriedade _net.ipv4.ip_forward=
 
 `sudo nano /etc/sysctl.conf`
 
