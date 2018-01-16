@@ -6,7 +6,7 @@
 
 `sudo nano /etc/hostapd/hostapd.conf`
 
-Configurar para 1 a propriedade _net.ipv4.ip_forward=
+Configurar para 1 a propriedade _net.ipv4.ip_forward
 
 `sudo nano /etc/sysctl.conf`
 
