@@ -3,7 +3,7 @@
       
 | Port | Aplicação       | socket      | url             |
 |------|-----------------|-------------|-----------------|
-|15672 |web Adm RabbitMQ |             
+|15672 |RabbitMQ adm     |             
 |1883  |MQTT             |
 |3000  |ntopng           |
 |8000  |gtracker.com     |              | gtracker.com   |
