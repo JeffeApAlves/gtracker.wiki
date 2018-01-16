@@ -14,7 +14,7 @@ python <python_path>/site-packages/pgadmin4/pgAdmin4.py
 ```
 ## Configuração
 ```shell
-sudo nano ~<python_path>/site-packages/pgadmin4/config.py
+sudo nano <python_path>/site-packages/pgadmin4/config.py
 ```
 1. Verificando o banco
 ```shell
